@@ -1,0 +1,6 @@
+true/predicted,Cabbage,Capsicum,Cucumber,Potato,Tomato
+Cabbage,1,1,1,7,20
+Capsicum,2,7,1,9,11
+Cucumber,2,1,4,12,11
+Potato,0,1,0,23,6
+Tomato,0,3,0,15,12

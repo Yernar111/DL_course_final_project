@@ -1,0 +1,11 @@
+run_id,model_name,frozen,augmentation,dropout,seed,lr,weight_decay,batch_size,device,checkpoint_path,history_path,best_epoch,best_val_loss,best_val_acc,best_val_macro_f1,test_acc,test_macro_f1
+1,SimpleCNN,False,False,0.3,42,0.001,0.001,64,cuda,models/1.pth,logs/1.json,4,0.112,0.981,0.981,0.3133,0.2702
+2,ResNet18,True,False,0.3,42,0.001,0.001,64,cuda,models/2.pth,logs/2.json,15,0.0046,0.999,0.999,0.7,0.7031
+3,ResNet18,False,False,0.3,42,0.0001,0.0001,64,cuda,models/3.pth,logs/3.json,15,0.0001,1.0,1.0,0.6067,0.6031
+4,SimpleCNN,False,True,0.3,42,0.001,0.001,64,cuda,models/4.pth,logs/4.json,7,0.1348,0.986,0.986,0.2933,0.2277
+5,SimpleCNN,False,False,0.3,84,0.001,0.001,64,cuda,models/5.pth,logs/5.json,7,0.0975,0.977,0.9771,0.3333,0.3112
+6,SimpleCNN,False,False,0.4,199,0.001,0.001,64,cuda,models/6.pth,logs/6.json,7,0.072,0.987,0.987,0.3133,0.2714
+7,ResNet18,False,False,0.5,84,0.0001,0.0001,64,cuda,models/7.pth,logs/7.json,10,0.0001,1.0,1.0,0.6267,0.6282
+8,ResNet18,True,True,0.5,199,0.0001,0.0001,64,cuda,models/8.pth,logs/8.json,15,0.0729,0.996,0.996,0.7467,0.7473
+9,ResNet18,False,False,0.5,199,0.003,0.001,64,cuda,models/9.pth,logs/9.json,2,0.3183,0.899,0.9037,0.3533,0.3065
+10,ResNet18,False,True,0.5,199,0.0001,0.0001,64,cuda,models/10.pth,logs/10.json,10,0.0001,1.0,1.0,0.7,0.7001
